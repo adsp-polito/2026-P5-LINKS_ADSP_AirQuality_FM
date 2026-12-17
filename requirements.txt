@@ -1,0 +1,29 @@
+# CopFM-1.0 on odin: uv pip install -r requirements.txt  (inside the AQP venv)
+# The professor's library is NOT listed here: it is installed separately with --no-deps (see setup_odin.sh)
+
+# deep learning (Copernicus-FM)
+torch            # check `nvidia-smi` on a GPU node: the build must match its CUDA
+torchvision
+timm
+einops
+
+# data and geospatial
+numpy
+pandas
+pyarrow          # parquet files (stations, rows table)
+geopandas
+shapely
+pyproj
+rasterio
+pydantic         # needed by the professor's library
+pyyaml
+
+# head and evaluation
+scikit-learn
+joblib
+matplotlib
+
+# running the notebook as a batch job
+jupyter
+nbconvert
+ipykernel
