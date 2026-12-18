@@ -1,4 +1,4 @@
-# CopFM-1.0 on odin: uv pip install -r requirements.txt  (inside the AQP venv)
+# CopFM-1.x on odin: uv pip install -r requirements.txt   (inside your virtual environment)
 # The professor's library is NOT listed here: it is installed separately with --no-deps (see setup_odin.sh)
 
 # deep learning (Copernicus-FM)
@@ -22,6 +22,9 @@ pyyaml
 scikit-learn
 joblib
 matplotlib
+xgboost          # CopFM-1.1 head models
+lightgbm
+catboost
 
 # running the notebook as a batch job
 jupyter
